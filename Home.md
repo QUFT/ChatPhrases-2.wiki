@@ -11,16 +11,16 @@ ChatPhrases is a very simple plugin. Instead of developers having to make sure t
 
 ChatPhrases also allows server owners the ability to edit these phrases in the config.yml file. This way, a server can configure phrases to link to their website for support or to standardise certain messages. 
 
-### For Developers
-
-* [Installing ChatPhrases in your Plugin](https://github.com/ZeWildGuy/ChatPhrases/wiki/Installation-Guide#installing-chatphrases-in-your-plugin)
-* [Using ChatPhrases in your Plugin](https://github.com/ZeWildGuy/ChatPhrases/wiki/Using-ChatPhrases-in-your-Plugin)
-
 ### For Server Owners
 
 * [Installing ChatPhrases on your Server](https://github.com/ZeWildGuy/ChatPhrases/wiki/Installation-Guide#installing-chatphrases-on-your-server)
 * [Config.yml Reference](https://github.com/ZeWildGuy/ChatPhrases/wiki/Config.yml-Reference)
 * [Using ChatPhrases on your Server](https://github.com/ZeWildGuy/ChatPhrases/wiki/using-chatphrases-on-your-server)
+
+### For Developers
+
+* [Installing ChatPhrases in your Plugin](https://github.com/ZeWildGuy/ChatPhrases/wiki/Installation-Guide#installing-chatphrases-in-your-plugin)
+* [Using ChatPhrases in your Plugin](https://github.com/ZeWildGuy/ChatPhrases/wiki/Using-ChatPhrases-in-your-Plugin)
 
 ### Quick References
 
