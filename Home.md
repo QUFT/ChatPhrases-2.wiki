@@ -13,9 +13,8 @@ ChatPhrases also allows server owners the ability to edit these phrases in the c
 
 ### For Server Owners
 
-* [Installing ChatPhrases on your Server](https://github.com/ZeWildGuy/ChatPhrases/wiki/Installation-Guide#installing-chatphrases-on-your-server)
-* [Config.yml Reference](https://github.com/ZeWildGuy/ChatPhrases/wiki/Config.yml-Reference)
-* [Using ChatPhrases on your Server](https://github.com/ZeWildGuy/ChatPhrases/wiki/using-chatphrases-on-your-server)
+* [Installing ChatPhrases on your Server](https://github.com/QUFT/ChatPhrases-2/wiki/Installation-guide#installing-on-your-server)
+* [Using ChatPhrases on your Server](https://github.com/QUFT/ChatPhrases-2/wiki/Using-ChatPhrases-on-your-Server)
 
 ### For Developers
 
@@ -24,4 +23,4 @@ ChatPhrases also allows server owners the ability to edit these phrases in the c
 ### Quick References
 
 * [Formatting Code Reference](https://github.com/ZeWildGuy/ChatPhrases/wiki/Formatting-Code-Reference)
-* [Config.yml Reference](https://github.com/ZeWildGuy/ChatPhrases/wiki/Config.yml-Reference)
+* [ChatPhrase Methods](https://github.com/ZeWildGuy/ChatPhrases/wiki/Config.yml-Reference)
