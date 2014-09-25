@@ -19,8 +19,7 @@ ChatPhrases also allows server owners the ability to edit these phrases in the c
 
 ### For Developers
 
-* [Installing ChatPhrases in your Plugin](https://github.com/ZeWildGuy/ChatPhrases/wiki/Installation-Guide#installing-chatphrases-in-your-plugin)
-* [Using ChatPhrases in your Plugin](https://github.com/ZeWildGuy/ChatPhrases/wiki/Using-ChatPhrases-in-your-Plugin)
+* [Using ChatPhrases in your Plugin](https://github.com/QUFT/ChatPhrases-2/wiki/Using-ChatPhrases-in-your-Plugin)
 
 ### Quick References
 
