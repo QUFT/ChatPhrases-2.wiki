@@ -22,5 +22,5 @@ ChatPhrases also allows server owners the ability to edit these phrases in the c
 
 ### Quick References
 
-* [Formatting Code Reference](https://github.com/ZeWildGuy/ChatPhrases/wiki/Formatting-Code-Reference)
-* [ChatPhrase Methods](https://github.com/ZeWildGuy/ChatPhrases/wiki/Config.yml-Reference)
+* [Formatting Code Reference - need updated link](https://github.com/ZeWildGuy/ChatPhrases/wiki/Formatting-Code-Reference)
+* [ChatPhrase Methods - need updated link](https://github.com/ZeWildGuy/ChatPhrases/wiki/Config.yml-Reference)
