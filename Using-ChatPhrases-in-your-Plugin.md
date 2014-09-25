@@ -40,6 +40,8 @@ ChatPhrases offers users the ability to define variables for phrases. Variables 
 
 To define a variable, you put down two `%` symbols with the id of the variable between them. This is similar to the syntax used for separating the phrase id and contents, therefore you **must** not use `%b%` as a variable definition. E.g. `This a a phrase with a %variable%` In the example, the name of the variable is "variable", when defining a value to this variable, the variable_name will be the value between the % symbols.
 
+When naming variables, you should try to describe what they do so that others editing or using the phrase know what the value should be.
+
 **NOTE** 
 The plugin comes with the following phrases already defined: <br />
 `example_phrase`, `phrase_id`, `unknown_command`, `no_permissions`, `no_valid_arguments`, `reloading_plugin`.
