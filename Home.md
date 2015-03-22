@@ -9,7 +9,7 @@ Here you can find all the information you need, to be able to effectively use Ch
 
 ChatPhrases is a very simple plugin. Instead of developers having to make sure they use the correct formatting and wording every time they write something that is sent to chat, it gives them(the developers) the ability to define phrases to use throughout their plugins. This allows for easy reuse of commonly used phrases. 
 
-ChatPhrases also allows server owners the ability to edit these phrases in the config.yml file. This way, a server can configure phrases to link to their website for support or to standardise certain messages. 
+ChatPhrases also allows server owners the ability to edit these phrases in the config.yml file. This way, a server can configure phrases to link to their website for support or to standardise certain messages. Server owners can also override certain messages such as kick, ban and server close and replace them with their own customised messages.
 
 ### For Server Owners
 
