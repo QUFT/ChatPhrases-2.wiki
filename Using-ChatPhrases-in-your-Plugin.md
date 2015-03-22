@@ -31,8 +31,8 @@ Following these simple steps will guide you through the process of creating phra
 1. For each phrase you want to be able to use, use the following method in your `onEnable()` class:<br />
       `ChatPhrase.register("phrase_id", "phrase_content");`<br />
    `phrase_id` is the simple id string, used to find your phrase when using the `getPhrase()` method.<br />
-Unless you want another phrase to be able to override your phrase, it is recommend that you use a prefix on your phrase id, to make sure that your plugin is the only plugin using that phrase id. <br />
-   `phrase_content` is what is returned when requesting the phrase. You may use any normal minecraft formatting codes. <br />
+Unless you want another plugin to be able to override your phrase, it is recommend that you use a prefix on your phrase id, to make sure that your plugin is the only plugin using that phrase id. <br />
+   `phrase_content` is what is returned when requesting the phrase. You may use any normal Minecraft chat formatting codes. <br />
 
 ### Defining variables in your phrase
 
